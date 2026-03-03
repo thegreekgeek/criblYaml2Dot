@@ -231,7 +231,7 @@ class TestGraphGenerator(unittest.TestCase):
     def test_get_edge_attributes_medium_volume(self):
         """Test edge styling for medium volume traffic."""
         attrs = _get_edge_attributes(500, 1000)
-        self.assertEqual(attrs["color"], "orange")
+        self.assertEqual(attrs["color"], "gold")
         self.assertGreater(float(attrs["penwidth"]), 2.0)
 
     def test_get_edge_attributes_low_volume(self):
