@@ -81,9 +81,8 @@ The project has evolved from a local file-based script to a fully dockerized web
 
 ## Additional Documentation
 
-For internal code documentation and contribution guidelines:
-- [Code Reference](./docs/CODE_REFERENCE.md)
-- [Contributing Guidelines](./CONTRIBUTING.md)
+For a complete guide to the project, including Architecture, Code Reference, API Reference, and other key resources, please refer to the central documentation index:
+- [DOCUMENTATION.md](./DOCUMENTATION.md)
 
 For detailed information on the Cribl API usage, refer to the local documentation files:
 - [Cribl API Introduction](./docs/cribl_api_intro.md)
