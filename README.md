@@ -7,6 +7,8 @@ A Flask application that visualizes Cribl Stream pipelines and their connections
 *   **Dynamic Visualization**: Automatically generates a visual representation of your Cribl pipelines.
 *   **Real-time Data**: Fetches the latest configuration directly from your Cribl Stream instance.
 *   **Visual Clarity**: Uses Graphviz to layout nodes (inputs, outputs) and edges (pipelines) clearly.
+*   **Metrics Overlay**: Live traffic indicators (EPS metrics) on nodes and edges, health status color-coding, and dynamic edge styling based on throughput volume.
+*   **Configuration Analysis**: Detects orphan inputs and outputs, and calculates pipeline complexity with intuitive indicators.
 *   **Dockerized**: Easy to deploy using Docker and Docker Compose.
 
 ## Prerequisites
@@ -106,9 +108,7 @@ This repository includes local copies of Cribl API documentation for reference:
 
 ## Documentation
 
-For a high-level overview of the system architecture, please see [Architecture Overview](docs/ARCHITECTURE.md).
-
-For detailed technical documentation of the codebase, including class references and logic, please see [Code Reference](docs/CODE_REFERENCE.md).
+Please see our comprehensive **[Documentation Index](DOCUMENTATION.md)** for links to Architecture, Code Reference, Feature guides, and external API documentation.
 
 ## Contributing
 
