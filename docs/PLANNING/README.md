@@ -4,31 +4,17 @@ Planning and specification documents for feature implementation.
 
 ---
 
-## Feature #2 Planning
+## Feature Planning
 
-### Implementation Plans
-- **[Implementation Plan](../../FEATURE_2_IMPLEMENTATION_PLAN.md)** - Detailed technical specification
-- **[Planning Summary](../../FEATURE_2_PLANNING_SUMMARY.md)** - Planning overview
-- **[Visual Plan](../../FEATURE_2_VISUAL_PLAN.md)** - Diagrams and flowcharts
+All active feature planning documents will be stored in this directory.
 
-### Contents
+### Typical Contents
 - Phase-by-phase breakdown
 - Code specifications
 - Test strategy
 - Timeline estimates
 - Visual diagrams
 - Success criteria
-
----
-
-## Using Planning Documents
-
-These documents provide:
-- ✅ Detailed technical specifications
-- ✅ Step-by-step implementation guides
-- ✅ Architecture and data flow diagrams
-- ✅ Timeline estimates
-- ✅ Success criteria
 
 ---
 
