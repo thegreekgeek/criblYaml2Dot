@@ -9,22 +9,14 @@ Documentation for each implemented feature:
 - **Feature #1:** Observability and Metrics Overlay
 - **Feature #2:** Configuration Analysis and Validation
 
-### [IMPLEMENTATION/](IMPLEMENTATION/) - Implementation Details
-Technical implementation documentation:
-- Code summaries
-- Test coverage reports
-- Implementation checklists
-
 ### [PLANNING/](PLANNING/) - Planning Documents
 Feature planning and architecture:
 - Feature specifications
 - Implementation plans
 - Visual planning documents
 
-### [API/](API/) - API Documentation
-- API method reference
-- Code reference guide
-- Configuration documentation
+### API Reference
+- [CODE_REFERENCE.md](CODE_REFERENCE.md) - Technical implementation details and API Reference
 
 ---
 
@@ -36,23 +28,21 @@ Feature planning and architecture:
 ### For Feature #2 Documentation
 → See [FEATURES/FEATURE_2/](FEATURES/FEATURE_2/)
 
-### For Implementation Details
-→ See [IMPLEMENTATION/](IMPLEMENTATION/)
-
 ### For Planning & Specifications
 → See [PLANNING/](PLANNING/)
 
-### For API Reference
-→ See [API/](API/)
+### For Code Reference
+→ See [CODE_REFERENCE.md](CODE_REFERENCE.md)
 
 ---
 
 ## 📖 Getting Started
 
 1. **New to the project?** → Start with [README.md](../README.md)
-2. **Want to use Feature #1?** → See [FEATURES/FEATURE_1/README.md](FEATURES/FEATURE_1/README.md)
-3. **Want to use Feature #2?** → See [FEATURES/FEATURE_2/README.md](FEATURES/FEATURE_2/README.md)
-4. **Need API docs?** → See [API/CODE_REFERENCE.md](API/CODE_REFERENCE.md)
+2. **Looking for Central documentation index?** → See [DOCUMENTATION.md](../DOCUMENTATION.md)
+3. **Want to use Feature #1?** → See [FEATURES/FEATURE_1/README.md](FEATURES/FEATURE_1/README.md)
+4. **Want to use Feature #2?** → See [FEATURES/FEATURE_2/README.md](FEATURES/FEATURE_2/README.md)
+5. **Need API docs?** → See [CODE_REFERENCE.md](CODE_REFERENCE.md)
 
 ---
 
