@@ -74,6 +74,10 @@ Returns error rates, drop rates, and other health diagnostics. Gracefully handle
 Retrieves health information for all output destinations. It queries `/api/v1/m/{group_id}/system/health/outputs`.
 Returns error rates, drop rates, and other health diagnostics. Gracefully handles missing endpoint.
 
+#### `get_pipeline_functions(group_id, pipeline_id)` *(New - Feature #2)*
+Retrieves detailed information for a specific pipeline in a specific worker group. It queries `/api/v1/m/{group_id}/pipelines/{pipeline_id}`.
+Returns pipeline configuration details, particularly its function array used for calculating complexity.
+
 ### Helper Methods
 -   `_get(endpoint)`: Performs a GET request to the specified endpoint, handling common errors like 401 Unauthorized.
 -   `_post(endpoint, payload)`: Performs a POST request to the specified endpoint.
@@ -97,6 +101,15 @@ Determines node fill color based on health data.
 -   `error_rate > 10%` or `drop_rate > 10%` → `"lightcoral"` (critical/red)
 -   `5% ≤ error_rate ≤ 10%` or `5% ≤ drop_rate ≤ 10%` → `"lightyellow"` (warning/yellow)
 -   Otherwise → `None` (use default color)
+
+#### `_detect_orphan_inputs(inputs, connections_map)` *(New - Feature #2)*
+Identifies input sources that have no outgoing connections.
+
+#### `_detect_orphan_outputs(outputs, all_connections)` *(New - Feature #2)*
+Identifies output destinations with no incoming connections.
+
+#### `_calculate_pipeline_complexity(pipeline_obj)` *(New - Feature #2)*
+Calculates complexity score for a pipeline based on function count. Returns a dictionary containing the complexity level and display label with indicators.
 
 #### `_get_edge_attributes(eps_value, max_eps)` *(New - Feature #1)*
 Calculates edge styling (penwidth and color) based on throughput (EPS).
@@ -124,11 +137,12 @@ This function orchestrates the creation of the Graphviz visualization with metri
 **Parameters:**
 -   `api_client`: An instance of `CriblAPI`.
 
-**Features (Feature #1: Observability & Metrics Overlay):**
-1.  **Real-time metrics** - Fetches EPS, event counts, error rates, and drop rates
-2.  **Health-based coloring** - Nodes colored red/yellow/green based on error rates
-3.  **Edge metrics** - Pipeline EPS displayed on connection edges
-4.  **Dynamic edge styling** - Line thickness and color indicate relative throughput
+**Features (Feature #1 & Feature #2):**
+1.  **Real-time metrics** - Fetches EPS, event counts, error rates, and drop rates.
+2.  **Health-based coloring** - Nodes colored red/yellow/green based on error rates.
+3.  **Edge metrics** - Pipeline EPS displayed on connection edges.
+4.  **Dynamic edge styling** - Line thickness and color indicate relative throughput.
+5.  **Configuration Analysis** - Detects orphan inputs/outputs, disabled components, and scores pipeline complexity.
 
 **Process:**
 1.  **Initialize Graph**: Creates a `graphviz.Digraph` object with specific attributes (rankdir="LR", splines="polylines").
@@ -138,15 +152,16 @@ This function orchestrates the creation of the Graphviz visualization with metri
     -   Inputs (`get_sources`) and input status/health metrics
     -   Outputs (`get_destinations`) and output status/health metrics
     -   Pipeline status metrics (`get_pipeline_status`)
-5.  **Calculate Normalization**: Finds max EPS across all nodes/pipelines for edge scaling
+5.  **Calculate Normalization**: Finds max EPS across all nodes/pipelines for edge scaling.
 6.  **Create Nodes**:
-    -   **Inputs**: Iterates through inputs. Skips disabled inputs. Colors based on health (`_get_node_color`). Labels include EPS metrics.
+    -   **Inputs**: Iterates through inputs. Detects disabled and orphan inputs, overriding health styling if applicable.
     -   **Outputs**: Same as inputs but with different default color (lightgreen).
+    -   **Disabled Cluster**: Iterates over disabled inputs and outputs separately, creating a compact dashed cluster in the bottom corner of the group.
 7.  **Create Edges**:
     -   Iterates through input connections.
     -   Retrieves pipeline metrics for each connection.
     -   Applies dynamic styling using `_get_edge_attributes` based on EPS.
-    -   Labels edges with pipeline name and EPS metrics.
+    -   Labels edges with pipeline name, EPS metrics, and complexity labels.
 
 **Error Handling:**
 -   All metric API calls wrapped in try-catch
@@ -190,4 +205,4 @@ If an exception occurs (e.g., API error), it renders `error.html` with the error
 
 ### Caching
 
-The application uses a simple global variable `_cached_api_client` to cache the `CriblAPI` instance. This prevents re-authentication on every request. The cache is initialized via `get_cached_api_client()`, which reads environment variables and creates a new client if one doesn't exist.
+The application uses a simple global variable `_cached_api_client` to cache the `CriblAPI` instance. This prevents re-authentication on every request. The cache is initialized via `get_cached_api_client()`, which reads environment variables and creates a new client if one doesn't exist. The application also leverages `functools.lru_cache` to cache the generated graph SVG output (TTL: 60 seconds) avoiding repeated Graphviz execution.
