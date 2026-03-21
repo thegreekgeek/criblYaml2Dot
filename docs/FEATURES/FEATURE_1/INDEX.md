@@ -8,13 +8,13 @@
 ## 📚 Documentation Index
 
 ### Quick References
-- **[Quick Reference](FEATURE_1_QUICK_REFERENCE.md)** (5 min) - Visual guide and FAQs
+- **[Quick Reference](../../../FEATURE_1_QUICK_REFERENCE.md)** (5 min) - Visual guide and FAQs
 - **[Complete Guide](FEATURE_1_METRICS_OVERLAY.md)** (15 min) - Full feature documentation
 
 ### Implementation Details
-- **[Final Report](FEATURE_1_FINAL_REPORT.md)** (10 min) - Deployment readiness
-- **[Implementation Summary](IMPLEMENTATION_SUMMARY_FEATURE_1.md)** (10 min) - Technical details
-- **[Completion Notice](FEATURE_1_COMPLETE.md)** (3 min) - What was delivered
+- **[Final Report](../../../FEATURE_1_FINAL_REPORT.md)** (10 min) - Deployment readiness
+- **[Implementation Summary](../../../IMPLEMENTATION_SUMMARY_FEATURE_1.md)** (10 min) - Technical details
+- **[Completion Notice](../../../FEATURE_1_COMPLETE.md)** (3 min) - What was delivered
 
 ### Reference
 - **[Documentation Index](FEATURE_1_DOCUMENTATION_INDEX.md)** - All Feature #1 docs
