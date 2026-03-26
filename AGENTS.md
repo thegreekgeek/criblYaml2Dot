@@ -81,14 +81,4 @@ The project has evolved from a local file-based script to a fully dockerized web
 
 ## Additional Documentation
 
-For internal code documentation and contribution guidelines:
-- [Code Reference](./docs/CODE_REFERENCE.md)
-- [Contributing Guidelines](./CONTRIBUTING.md)
-
-For detailed information on the Cribl API usage, refer to the local documentation files:
-- [Cribl API Introduction](./docs/cribl_api_intro.md)
-- [Cribl API Update Configs](./docs/cribl_api_update_configs.md)
-- [Cribl API Authentication](./docs/cribl_api_authentication.md)
-
-The OpenAPI definition is available at:
-- [cribl-apidocs-4.15.1-1b453caa.yml](./docs/cribl-apidocs-4.15.1-1b453caa.yml)
+For a complete guide to all project documentation (including Code Reference, API guides, and Contribution Guidelines), please start with the [Project Documentation Index](./DOCUMENTATION.md).
