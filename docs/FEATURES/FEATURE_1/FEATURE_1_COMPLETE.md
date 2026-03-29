@@ -165,8 +165,7 @@ All tests:
 ## 📚 Documentation
 
 For detailed documentation, see:
-- [Feature #1 Metrics Overlay Guide](../FEATURE_1_METRICS_OVERLAY.md)
-- [Implementation Summary](IMPLEMENTATION_SUMMARY_FEATURE_1.md)
+- [Feature #1 Metrics Overlay Guide](FEATURE_1_METRICS_OVERLAY.md)
 - [Quick Reference](FEATURE_1_QUICK_REFERENCE.md)
 
 ---
