@@ -1,59 +1,27 @@
-# Documentation Structure
+# Documentation Directory Index
 
-This directory organizes all project documentation by category for easier navigation.
+This directory organizes all project documentation. The primary entry point for documentation is [DOCUMENTATION.md](../DOCUMENTATION.md) at the project root.
 
 ## 📚 Main Categories
 
-### [FEATURES/](FEATURES/) - Feature Implementation Guides
-Documentation for each implemented feature:
-- **Feature #1:** Observability and Metrics Overlay
-- **Feature #2:** Configuration Analysis and Validation
+### [ARCHITECTURE.md](ARCHITECTURE.md)
+A high-level overview of the Cribl Pipeline Visualizer architecture, detailing system components and data flow.
 
-### [IMPLEMENTATION/](IMPLEMENTATION/) - Implementation Details
-Technical implementation documentation:
-- Code summaries
-- Test coverage reports
-- Implementation checklists
+### [CODE_REFERENCE.md](CODE_REFERENCE.md)
+Detailed technical documentation for the codebase, including environment variables, API client details, and graph generation logic.
 
-### [PLANNING/](PLANNING/) - Planning Documents
-Feature planning and architecture:
-- Feature specifications
-- Implementation plans
-- Visual planning documents
+### [FEATURES/](FEATURES/)
+Documentation for specific feature implementations:
+- **[Feature #1: Observability and Metrics Overlay](FEATURES/FEATURE_1/)**
+- **[Feature #2: Configuration Analysis and Validation](FEATURES/FEATURE_2/)**
 
-### [API/](API/) - API Documentation
-- API method reference
-- Code reference guide
-- Configuration documentation
+### API Documentation (External)
+Reference materials for the Cribl API:
+- [Cribl API Introduction](cribl_api_intro.md)
+- [Cribl API Authentication](cribl_api_authentication.md)
+- [Cribl API Update Configs](cribl_api_update_configs.md)
+- [OpenAPI Definition (v4.15.1)](cribl-apidocs-4.15.1-1b453caa.yml)
 
 ---
 
-## 🎯 Quick Navigation
-
-### For Feature #1 Documentation
-→ See [FEATURES/FEATURE_1/](FEATURES/FEATURE_1/)
-
-### For Feature #2 Documentation
-→ See [FEATURES/FEATURE_2/](FEATURES/FEATURE_2/)
-
-### For Implementation Details
-→ See [IMPLEMENTATION/](IMPLEMENTATION/)
-
-### For Planning & Specifications
-→ See [PLANNING/](PLANNING/)
-
-### For API Reference
-→ See [API/](API/)
-
----
-
-## 📖 Getting Started
-
-1. **New to the project?** → Start with [README.md](../README.md)
-2. **Want to use Feature #1?** → See [FEATURES/FEATURE_1/README.md](FEATURES/FEATURE_1/README.md)
-3. **Want to use Feature #2?** → See [FEATURES/FEATURE_2/README.md](FEATURES/FEATURE_2/README.md)
-4. **Need API docs?** → See [API/CODE_REFERENCE.md](API/CODE_REFERENCE.md)
-
----
-
-**All documentation is organized and cross-linked for easy navigation.**
+**For a complete guide and consolidated links to all documentation, please see [DOCUMENTATION.md](../DOCUMENTATION.md).**
