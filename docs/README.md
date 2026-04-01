@@ -1,30 +1,23 @@
 # Documentation Structure
 
-This directory organizes all project documentation by category for easier navigation.
+This directory organizes all project documentation by category for easier navigation. Note that the primary documentation index for the project is located at [`DOCUMENTATION.md`](../DOCUMENTATION.md) in the project root.
 
 ## 📚 Main Categories
 
 ### [FEATURES/](FEATURES/) - Feature Implementation Guides
 Documentation for each implemented feature:
-- **Feature #1:** Observability and Metrics Overlay
-- **Feature #2:** Configuration Analysis and Validation
+- **Feature #1:** [Observability and Metrics Overlay](FEATURES/FEATURE_1_METRICS_OVERLAY.md)
+- **Feature #2:** [Configuration Analysis and Validation](FEATURES/FEATURE_2_CONFIGURATION_ANALYSIS.md)
 
-### [IMPLEMENTATION/](IMPLEMENTATION/) - Implementation Details
-Technical implementation documentation:
-- Code summaries
-- Test coverage reports
-- Implementation checklists
+### Core Documentation
+- **[ARCHITECTURE.md](ARCHITECTURE.md)** - High-level system overview
+- **[CODE_REFERENCE.md](CODE_REFERENCE.md)** - Technical details and codebase reference
 
-### [PLANNING/](PLANNING/) - Planning Documents
-Feature planning and architecture:
-- Feature specifications
-- Implementation plans
-- Visual planning documents
-
-### [API/](API/) - API Documentation
-- API method reference
-- Code reference guide
-- Configuration documentation
+### API Reference
+- [Cribl API Introduction](cribl_api_intro.md)
+- [Authentication](cribl_api_authentication.md)
+- [Update Configurations](cribl_api_update_configs.md)
+- [OpenAPI Definition](cribl-apidocs-4.15.1-1b453caa.yml)
 
 ---
 
@@ -36,15 +29,6 @@ Feature planning and architecture:
 ### For Feature #2 Documentation
 → See [FEATURES/FEATURE_2/](FEATURES/FEATURE_2/)
 
-### For Implementation Details
-→ See [IMPLEMENTATION/](IMPLEMENTATION/)
-
-### For Planning & Specifications
-→ See [PLANNING/](PLANNING/)
-
-### For API Reference
-→ See [API/](API/)
-
 ---
 
 ## 📖 Getting Started
@@ -52,8 +36,4 @@ Feature planning and architecture:
 1. **New to the project?** → Start with [README.md](../README.md)
 2. **Want to use Feature #1?** → See [FEATURES/FEATURE_1/README.md](FEATURES/FEATURE_1/README.md)
 3. **Want to use Feature #2?** → See [FEATURES/FEATURE_2/README.md](FEATURES/FEATURE_2/README.md)
-4. **Need API docs?** → See [API/CODE_REFERENCE.md](API/CODE_REFERENCE.md)
-
----
-
-**All documentation is organized and cross-linked for easy navigation.**
+4. **Need to understand codebase?** → See [CODE_REFERENCE.md](CODE_REFERENCE.md)
