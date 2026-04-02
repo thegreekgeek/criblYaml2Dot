@@ -106,9 +106,9 @@ This repository includes local copies of Cribl API documentation for reference:
 
 ## Documentation
 
-For a high-level overview of the system architecture, please see [Architecture Overview](docs/ARCHITECTURE.md).
+For a complete guide to the project's documentation, including architecture, API references, code details, and feature guides, please see our central documentation index:
 
-For detailed technical documentation of the codebase, including class references and logic, please see [Code Reference](docs/CODE_REFERENCE.md).
+[**📚 View Project Documentation**](DOCUMENTATION.md)
 
 ## Contributing
 

@@ -74,6 +74,10 @@ Returns error rates, drop rates, and other health diagnostics. Gracefully handle
 Retrieves health information for all output destinations. It queries `/api/v1/m/{group_id}/system/health/outputs`.
 Returns error rates, drop rates, and other health diagnostics. Gracefully handles missing endpoint.
 
+#### `get_pipeline_functions(group_id, pipeline_id)` *(New - Feature #2)*
+Retrieves detailed function information for complexity calculation. It queries `/api/v1/m/{group_id}/pipelines/{pipeline_id}`.
+Returns detailed pipeline function data. Gracefully handles API failure by returning an empty dict.
+
 ### Helper Methods
 -   `_get(endpoint)`: Performs a GET request to the specified endpoint, handling common errors like 401 Unauthorized.
 -   `_post(endpoint, payload)`: Performs a POST request to the specified endpoint.
@@ -83,6 +87,35 @@ Returns error rates, drop rates, and other health diagnostics. Gracefully handle
 The graph generation logic resides in `graph_generator.py`.
 
 ### Helper Functions
+
+#### `_detect_orphan_inputs(inputs, connections_map)` *(New - Feature #2)*
+Finds input sources with no outgoing connections.
+
+**Parameters:**
+-   `inputs` (list): List of input source objects.
+-   `connections_map` (dict): Map of `input_id` to connections list.
+
+**Returns:**
+-   `set`: IDs of orphaned inputs.
+
+#### `_detect_orphan_outputs(outputs, all_connections)` *(New - Feature #2)*
+Finds output destinations with no incoming references.
+
+**Parameters:**
+-   `outputs` (list): List of output destination objects.
+-   `all_connections` (list): All connection objects from all inputs.
+
+**Returns:**
+-   `set`: IDs of orphaned outputs.
+
+#### `_calculate_pipeline_complexity(pipeline_obj)` *(New - Feature #2)*
+Scores pipeline complexity based on function count.
+
+**Parameters:**
+-   `pipeline_obj` (dict): Pipeline object with function data.
+
+**Returns:**
+-   `dict`: `{"score": int, "level": str, "label": str}` indicating complexity level ("low", "medium", or "high").
 
 #### `_get_node_color(health_metrics)` *(New - Feature #1)*
 Determines node fill color based on health data.
@@ -124,29 +157,37 @@ This function orchestrates the creation of the Graphviz visualization with metri
 **Parameters:**
 -   `api_client`: An instance of `CriblAPI`.
 
-**Features (Feature #1: Observability & Metrics Overlay):**
-1.  **Real-time metrics** - Fetches EPS, event counts, error rates, and drop rates
-2.  **Health-based coloring** - Nodes colored red/yellow/green based on error rates
-3.  **Edge metrics** - Pipeline EPS displayed on connection edges
-4.  **Dynamic edge styling** - Line thickness and color indicate relative throughput
+**Features:**
+*   **Feature #1 (Observability & Metrics Overlay):**
+    1.  **Real-time metrics** - Fetches EPS, event counts, error rates, and drop rates
+    2.  **Health-based coloring** - Nodes colored red/yellow/green based on error rates
+    3.  **Edge metrics** - Pipeline EPS displayed on connection edges
+    4.  **Dynamic edge styling** - Line thickness and color indicate relative throughput
+*   **Feature #2 (Configuration Analysis and Validation):**
+    1.  **Orphan Detection** - Identifies and highlights isolated inputs and outputs with no connections
+    2.  **Disabled/Inactive Highlighting** - Visualizes disabled components instead of hiding them
+    3.  **Complexity Scoring** - Calculates function count for pipelines and displays complexity warnings on edge labels
 
 **Process:**
 1.  **Initialize Graph**: Creates a `graphviz.Digraph` object with specific attributes (rankdir="LR", splines="polylines").
 2.  **Fetch Worker Groups**: Calls `api_client.get_worker_groups()`. If no groups are found, it raises an exception.
 3.  **Iterate Groups**: For each worker group, it creates a subgraph (cluster).
 4.  **Fetch Data**: Retrieves:
-    -   Inputs (`get_sources`) and input status/health metrics
-    -   Outputs (`get_destinations`) and output status/health metrics
-    -   Pipeline status metrics (`get_pipeline_status`)
-5.  **Calculate Normalization**: Finds max EPS across all nodes/pipelines for edge scaling
+    -   Inputs (`get_sources`), input status/health metrics, and connection maps
+    -   Outputs (`get_destinations`), output status/health metrics, and all connections
+    -   Pipelines (`get_pipelines`), pipeline details (`get_pipeline_functions`), and pipeline status metrics (`get_pipeline_status`)
+5.  **Calculate Normalization & Analysis**:
+    -   Finds max EPS across all nodes/pipelines for edge scaling
+    -   Detects orphan inputs and outputs
+    -   Calculates pipeline complexity scores
 6.  **Create Nodes**:
-    -   **Inputs**: Iterates through inputs. Skips disabled inputs. Colors based on health (`_get_node_color`). Labels include EPS metrics.
+    -   **Inputs**: Iterates through inputs. Colors based on orphan status (highest priority, mistyrose), disabled status (lightgray), or health (`_get_node_color`). Labels include orphan/disabled prefixes and EPS metrics.
     -   **Outputs**: Same as inputs but with different default color (lightgreen).
 7.  **Create Edges**:
     -   Iterates through input connections.
-    -   Retrieves pipeline metrics for each connection.
+    -   Retrieves pipeline metrics and complexity scores for each connection.
     -   Applies dynamic styling using `_get_edge_attributes` based on EPS.
-    -   Labels edges with pipeline name and EPS metrics.
+    -   Labels edges with pipeline name, EPS metrics, and complexity warnings.
 
 **Error Handling:**
 -   All metric API calls wrapped in try-catch
