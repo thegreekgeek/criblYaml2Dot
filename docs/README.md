@@ -1,59 +1,25 @@
-# Documentation Structure
+# Documentation Directory Structure
 
-This directory organizes all project documentation by category for easier navigation.
+This directory contains technical documentation, feature guides, and planning documents for the Cribl Pipeline Visualizer.
 
-## 📚 Main Categories
+For a complete overview and entry point to all project documentation, please see the central [DOCUMENTATION.md](../DOCUMENTATION.md) file in the root directory.
 
-### [FEATURES/](FEATURES/) - Feature Implementation Guides
-Documentation for each implemented feature:
-- **Feature #1:** Observability and Metrics Overlay
-- **Feature #2:** Configuration Analysis and Validation
+## Directory Contents
 
-### [IMPLEMENTATION/](IMPLEMENTATION/) - Implementation Details
-Technical implementation documentation:
-- Code summaries
-- Test coverage reports
-- Implementation checklists
+*   [ARCHITECTURE.md](ARCHITECTURE.md): System overview, components, data flow, and deployment strategy.
+*   [CODE_REFERENCE.md](CODE_REFERENCE.md): Technical details of the codebase, including environment variables, API client details, graph generator logic, and Flask app routing.
+*   [FEATURES/](FEATURES/): Documentation and implementation details for specific features.
+    *   [Feature #1: Observability and Metrics Overlay](FEATURES/FEATURE_1/README.md)
+    *   [Feature #2: Configuration Analysis and Validation](FEATURES/FEATURE_2/README.md)
+*   [PLANNING/](PLANNING/): Feature planning and specification documents.
+*   [IMPLEMENTATION/](IMPLEMENTATION/): Technical implementation documentation.
+*   [API/](API/): API documentation.
 
-### [PLANNING/](PLANNING/) - Planning Documents
-Feature planning and architecture:
-- Feature specifications
-- Implementation plans
-- Visual planning documents
+## Cribl API Reference
 
-### [API/](API/) - API Documentation
-- API method reference
-- Code reference guide
-- Configuration documentation
+Local copies of external Cribl API documentation:
 
----
-
-## 🎯 Quick Navigation
-
-### For Feature #1 Documentation
-→ See [FEATURES/FEATURE_1/](FEATURES/FEATURE_1/)
-
-### For Feature #2 Documentation
-→ See [FEATURES/FEATURE_2/](FEATURES/FEATURE_2/)
-
-### For Implementation Details
-→ See [IMPLEMENTATION/](IMPLEMENTATION/)
-
-### For Planning & Specifications
-→ See [PLANNING/](PLANNING/)
-
-### For API Reference
-→ See [API/](API/)
-
----
-
-## 📖 Getting Started
-
-1. **New to the project?** → Start with [README.md](../README.md)
-2. **Want to use Feature #1?** → See [FEATURES/FEATURE_1/README.md](FEATURES/FEATURE_1/README.md)
-3. **Want to use Feature #2?** → See [FEATURES/FEATURE_2/README.md](FEATURES/FEATURE_2/README.md)
-4. **Need API docs?** → See [API/CODE_REFERENCE.md](API/CODE_REFERENCE.md)
-
----
-
-**All documentation is organized and cross-linked for easy navigation.**
+*   [cribl_api_intro.md](cribl_api_intro.md)
+*   [cribl_api_authentication.md](cribl_api_authentication.md)
+*   [cribl_api_update_configs.md](cribl_api_update_configs.md)
+*   [cribl-apidocs-4.15.1-1b453caa.yml](cribl-apidocs-4.15.1-1b453caa.yml)
