@@ -6,10 +6,9 @@ This directory contains all documentation for Feature #1.
 
 | File | Purpose | Read Time |
 |------|---------|-----------|
-| [FEATURE_1_METRICS_OVERLAY.md](../FEATURE_1_METRICS_OVERLAY.md) | Complete feature guide | 15 min |
-| [FEATURE_1_QUICK_REFERENCE.md](../../FEATURE_1_QUICK_REFERENCE.md) | Visual reference & FAQs | 5 min |
-| [IMPLEMENTATION_SUMMARY_FEATURE_1.md](../../IMPLEMENTATION_SUMMARY_FEATURE_1.md) | Implementation details | 10 min |
-| [FEATURE_1_FINAL_REPORT.md](../../FEATURE_1_FINAL_REPORT.md) | Deployment readiness | 10 min |
+| [FEATURE_1_METRICS_OVERLAY.md](FEATURE_1_METRICS_OVERLAY.md) | Complete feature guide | 15 min |
+| [FEATURE_1_QUICK_REFERENCE.md](FEATURE_1_QUICK_REFERENCE.md) | Visual reference & FAQs | 5 min |
+| [FEATURE_1_COMPLETE.md](FEATURE_1_COMPLETE.md) | Implementation details and delivery | 10 min |
 
 ## 🎯 Quick Start
 
@@ -31,16 +30,13 @@ svg = dot.pipe(format="svg").decode("utf-8")
 ## 📖 Reading Paths
 
 **Quick Overview (5 min):**
-→ [FEATURE_1_QUICK_REFERENCE.md](../../FEATURE_1_QUICK_REFERENCE.md)
+→ [FEATURE_1_QUICK_REFERENCE.md](FEATURE_1_QUICK_REFERENCE.md)
 
 **Complete Guide (15 min):**
-→ [FEATURE_1_METRICS_OVERLAY.md](../FEATURE_1_METRICS_OVERLAY.md)
+→ [FEATURE_1_METRICS_OVERLAY.md](FEATURE_1_METRICS_OVERLAY.md)
 
-**Implementation Details (10 min):**
-→ [IMPLEMENTATION_SUMMARY_FEATURE_1.md](../../IMPLEMENTATION_SUMMARY_FEATURE_1.md)
-
-**Deployment Info (10 min):**
-→ [FEATURE_1_FINAL_REPORT.md](../../FEATURE_1_FINAL_REPORT.md)
+**Implementation & Deployment Info (10 min):**
+→ [FEATURE_1_COMPLETE.md](FEATURE_1_COMPLETE.md)
 
 ---
 
