@@ -50,9 +50,10 @@ Feature planning and architecture:
 ## 📖 Getting Started
 
 1. **New to the project?** → Start with [README.md](../README.md)
-2. **Want to use Feature #1?** → See [FEATURES/FEATURE_1/README.md](FEATURES/FEATURE_1/README.md)
-3. **Want to use Feature #2?** → See [FEATURES/FEATURE_2/README.md](FEATURES/FEATURE_2/README.md)
-4. **Need API docs?** → See [API/CODE_REFERENCE.md](API/CODE_REFERENCE.md)
+2. **Looking for Central Documentation Index?** → See [DOCUMENTATION.md](../DOCUMENTATION.md)
+3. **Want to use Feature #1?** → See [FEATURES/FEATURE_1/README.md](FEATURES/FEATURE_1/README.md)
+4. **Want to use Feature #2?** → See [FEATURES/FEATURE_2/README.md](FEATURES/FEATURE_2/README.md)
+5. **Need API docs?** → See [API/CODE_REFERENCE.md](API/CODE_REFERENCE.md)
 
 ---
 
