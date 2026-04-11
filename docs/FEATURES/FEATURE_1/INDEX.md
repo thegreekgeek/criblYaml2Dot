@@ -12,8 +12,6 @@
 - **[Complete Guide](FEATURE_1_METRICS_OVERLAY.md)** (15 min) - Full feature documentation
 
 ### Implementation Details
-- **[Final Report](FEATURE_1_FINAL_REPORT.md)** (10 min) - Deployment readiness
-- **[Implementation Summary](IMPLEMENTATION_SUMMARY_FEATURE_1.md)** (10 min) - Technical details
 - **[Completion Notice](FEATURE_1_COMPLETE.md)** (3 min) - What was delivered
 
 ### Reference
@@ -48,13 +46,7 @@ svg = dot.pipe(format="svg").decode("utf-8")
 → [FEATURE_1_QUICK_REFERENCE.md](FEATURE_1_QUICK_REFERENCE.md)
 
 **Complete Understanding (15 min):**
-→ [FEATURE_1_METRICS_OVERLAY.md](../FEATURE_1_METRICS_OVERLAY.md)
-
-**Technical Details (10 min):**
-→ [IMPLEMENTATION_SUMMARY_FEATURE_1.md](IMPLEMENTATION_SUMMARY_FEATURE_1.md)
-
-**Deployment Info (10 min):**
-→ [FEATURE_1_FINAL_REPORT.md](FEATURE_1_FINAL_REPORT.md)
+→ [FEATURE_1_METRICS_OVERLAY.md](FEATURE_1_METRICS_OVERLAY.md)
 
 ---
 
@@ -94,10 +86,6 @@ Test Coverage:     100%
 |------|---------|
 | FEATURE_1_QUICK_REFERENCE.md | 5-minute visual guide |
 | FEATURE_1_COMPLETE.md | Completion notice |
-| FEATURE_1_FINAL_REPORT.md | Final implementation report |
-| FEATURE_1_DOCUMENTATION_INDEX.md | Complete documentation index |
-| FEATURE_1_CHECKLIST.md | Implementation checklist |
-| IMPLEMENTATION_SUMMARY_FEATURE_1.md | Technical implementation summary |
 
 ---
 
