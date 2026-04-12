@@ -96,7 +96,7 @@ Backward Compatible:    YES
 
 ## 📚 Files Created
 
-1. `docs/FEATURE_2_CONFIGURATION_ANALYSIS.md` - 450 lines
+1. `FEATURE_2_CONFIGURATION_ANALYSIS.md` - 450 lines
 2. `FEATURE_2_QUICK_REFERENCE.md` - 150 lines
 3. `IMPLEMENTATION_SUMMARY_FEATURE_2.md` - 280 lines
 
@@ -106,7 +106,7 @@ Backward Compatible:    YES
 2. `graph_generator.py` - +260 lines (helpers + updates)
 3. `tests/test_graph_generator.py` - +280 lines (16 tests)
 4. `tests/test_cribl_api.py` - +40 lines (2 tests)
-5. `docs/CODE_REFERENCE.md` - +35 lines (documentation)
+5. `../../API/CODE_REFERENCE.md` - +35 lines (documentation)
 
 ---
 
