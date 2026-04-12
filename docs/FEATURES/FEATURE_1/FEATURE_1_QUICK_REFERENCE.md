@@ -80,7 +80,7 @@ None new - uses existing:
 | `graph_generator.py` | Added 2 helper functions, enhanced main function |
 | `tests/test_graph_generator.py` | 7 new test cases |
 | `tests/test_cribl_api.py` | 4 new test cases |
-| `docs/CODE_REFERENCE.md` | Updated API & graph generator docs |
+| `../../API/CODE_REFERENCE.md` | Updated API & graph generator docs |
 
 ## Testing
 
