@@ -1,13 +1,16 @@
 # Documentation Structure
 
-This directory organizes all project documentation by category for easier navigation.
+This directory organizes all project documentation by category for easier navigation. For a consolidated index, please refer to the main [DOCUMENTATION.md](../DOCUMENTATION.md) in the project root.
 
-## 📚 Main Categories
+## 📚 Core Documentation
+*   **[Architecture Overview](ARCHITECTURE.md)**: System architecture and overview.
+
+## 📁 Subdirectories
 
 ### [FEATURES/](FEATURES/) - Feature Implementation Guides
 Documentation for each implemented feature:
-- **Feature #1:** Observability and Metrics Overlay
-- **Feature #2:** Configuration Analysis and Validation
+- **Feature #1:** Observability and Metrics Overlay ([README](FEATURES/FEATURE_1/README.md))
+- **Feature #2:** Configuration Analysis and Validation ([README](FEATURES/FEATURE_2/README.md))
 
 ### [IMPLEMENTATION/](IMPLEMENTATION/) - Implementation Details
 Technical implementation documentation:
@@ -17,14 +20,12 @@ Technical implementation documentation:
 
 ### [PLANNING/](PLANNING/) - Planning Documents
 Feature planning and architecture:
-- Feature specifications
-- Implementation plans
-- Visual planning documents
+- Feature Roadmap ([FEATURES.md](PLANNING/FEATURES.md))
+- Feature Feasibility ([FEATURE_FEASIBILITY.md](PLANNING/FEATURE_FEASIBILITY.md))
 
 ### [API/](API/) - API Documentation
-- API method reference
-- Code reference guide
-- Configuration documentation
+- Code Reference Guide ([CODE_REFERENCE.md](API/CODE_REFERENCE.md))
+- Cribl API Documentation
 
 ---
 
@@ -35,9 +36,6 @@ Feature planning and architecture:
 
 ### For Feature #2 Documentation
 → See [FEATURES/FEATURE_2/](FEATURES/FEATURE_2/)
-
-### For Implementation Details
-→ See [IMPLEMENTATION/](IMPLEMENTATION/)
 
 ### For Planning & Specifications
 → See [PLANNING/](PLANNING/)
