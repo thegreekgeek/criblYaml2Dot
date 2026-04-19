@@ -249,7 +249,7 @@ CriblAPI
 ## References
 
 - **API Documentation**: `docs/cribl_api_intro.md`
-- **Code Reference**: `docs/CODE_REFERENCE.md`
+- **Code Reference**: `docs/API/CODE_REFERENCE.md`
 - **Test Cases**: `tests/test_graph_generator.py`, `tests/test_cribl_api.py`
 
 ---
