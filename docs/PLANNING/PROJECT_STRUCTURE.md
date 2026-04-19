@@ -125,7 +125,7 @@ README.md → DOCUMENTATION.md → docs/FEATURES/ → Feature guides
 
 ### Path 2: Developer
 ```
-DOCUMENTATION.md → docs/CODE_REFERENCE.md → docs/FEATURES/
+DOCUMENTATION.md → docs/API/CODE_REFERENCE.md → docs/FEATURES/
 ```
 
 ### Path 3: Quick Lookup
@@ -215,7 +215,7 @@ FEATURE_*_COMPLETE.md / FEATURE_*_DELIVERY_REPORT.md
 ```
 DOCUMENTATION.md
     ↓
-docs/CODE_REFERENCE.md
+docs/API/CODE_REFERENCE.md
     ↓
 docs/FEATURES/*/README.md
 ```
