@@ -113,7 +113,7 @@ Calculates edge styling (penwidth and color) based on throughput (EPS).
 -   Scales penwidth: `1 + (normalized * 4)` → range [1, 5]
 -   Color mapping:
     -   `normalized > 0.8` → `"darkred"` (high volume)
-    -   `0.5 < normalized ≤ 0.8` → `"orange"` (medium-high volume)
+    -   `0.5 < normalized ≤ 0.8` → `"gold"` (medium-high volume)
     -   `0.2 < normalized ≤ 0.5` → `"gold"` (medium volume)
     -   `normalized ≤ 0.2` → `"gray"` (low volume)
 

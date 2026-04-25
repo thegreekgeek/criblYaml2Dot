@@ -41,7 +41,7 @@ Identifies unused inputs and outputs
 ### 2. Disabled Highlighting ✅
 Shows disabled components (instead of hiding)
 - Gray styling + dashed borders
-- [DISABLED] label prefix
+- [D] label prefix
 - Makes inactive config visible
 
 ### 3. Complexity Scoring ✅

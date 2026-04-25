@@ -22,12 +22,12 @@
 
 ### Disabled Nodes (Gray)
 ```
-[DISABLED] in_test
+[D] in_test
 ┌─────────────────────┐
 │ Light Gray Fill     │  ← lightgray color
 │ Gray Border         │  ← dashed style
 │ 60% Opacity         │  ← faded appearance
-│ [DISABLED] Prefix   │  ← marks as disabled
+│ [D] Prefix   │  ← marks as disabled
 └─────────────────────┘
 ```
 
@@ -65,7 +65,7 @@ process_pipeline
 ### 2. Disabled Highlighting
 - **Shows:** Disabled inputs/outputs in graph (instead of hiding)
 - **Shows:** Gray styling + dashed borders
-- **Shows:** [DISABLED] label prefix
+- **Shows:** [D] label prefix
 - **Use Case:** Document inactive configuration
 
 ### 3. Complexity Scoring
