@@ -11,7 +11,7 @@ criblYaml2Dot/
 │
 ├─ 📄 README.md                          ⭐ START HERE - Project overview
 ├─ 📄 DOCUMENTATION.md                   📚 Main documentation index (NEW)
-├─ 📄 FEATURES.md                        🎯 Feature roadmap
+├─ 📄 docs/PLANNING/FEATURES.md          🎯 Feature roadmap
 ├─ 📄 CONTRIBUTING.md                    🤝 How to contribute
 │
 ├─ 📄 FEATURE_1_QUICK_REFERENCE.md       ⚡ Feature #1 5-minute guide
@@ -83,7 +83,7 @@ criblYaml2Dot/
 ROOT/
 ├─ README.md                     ← Project overview
 ├─ DOCUMENTATION.md              ← All docs index (NEW)
-├─ FEATURES.md                   ← Feature list
+├─ docs/PLANNING/FEATURES.md     ← Feature list
 │
 ├─ FEATURE_1_QUICK_REFERENCE.md  ← 5-min Feature #1 guide
 ├─ FEATURE_2_QUICK_REFERENCE.md  ← 5-min Feature #2 guide
@@ -125,7 +125,7 @@ README.md → DOCUMENTATION.md → docs/FEATURES/ → Feature guides
 
 ### Path 2: Developer
 ```
-DOCUMENTATION.md → docs/CODE_REFERENCE.md → docs/FEATURES/
+DOCUMENTATION.md → docs/API/CODE_REFERENCE.md → docs/FEATURES/
 ```
 
 ### Path 3: Quick Lookup
@@ -169,7 +169,7 @@ Ready to scale
 **→ [DOCUMENTATION.md](DOCUMENTATION.md)**
 
 ### Entry Point 3: Documentation Folder
-**→ [docs/README.md](docs/README.md)**
+**→ [DOCUMENTATION.md](../../DOCUMENTATION.md)**
 
 ---
 
@@ -177,7 +177,7 @@ Ready to scale
 
 ### New Navigation Files
 - [x] DOCUMENTATION.md - Main index
-- [x] docs/README.md - Docs overview
+- [x] DOCUMENTATION.md - Docs overview
 - [x] docs/FEATURES/FEATURE_1/README.md - Feature #1 index
 - [x] docs/FEATURES/FEATURE_2/README.md - Feature #2 index
 
@@ -206,7 +206,7 @@ Ready to scale
 
 ### For Project Managers
 ```
-FEATURES.md
+docs/PLANNING/FEATURES.md
     ↓
 FEATURE_*_COMPLETE.md / FEATURE_*_DELIVERY_REPORT.md
 ```
@@ -215,7 +215,7 @@ FEATURE_*_COMPLETE.md / FEATURE_*_DELIVERY_REPORT.md
 ```
 DOCUMENTATION.md
     ↓
-docs/CODE_REFERENCE.md
+docs/API/CODE_REFERENCE.md
     ↓
 docs/FEATURES/*/README.md
 ```
