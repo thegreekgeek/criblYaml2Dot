@@ -73,7 +73,7 @@ AFTER:
    - Future work roadmap
    [290 lines]
 
-✅ docs/CODE_REFERENCE.md [UPDATED]
+✅ docs/API/CODE_REFERENCE.md [UPDATED]
    - New API methods documented
    - Graph generator enhancements explained
    [+45 lines]
