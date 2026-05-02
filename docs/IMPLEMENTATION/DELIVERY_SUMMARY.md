@@ -66,7 +66,7 @@
 ✓ FEATURE_1_QUICK_REFERENCE.md              (100+ lines)
 ✓ FEATURE_1_COMPLETE.md                     (200+ lines)
 ✓ FEATURE_1_FINAL_REPORT.md                 (250+ lines)
-✓ FEATURE_1_DOCUMENTATION_INDEX.md          (200+ lines)
+✓ FEATURE_1_DOCUMENTATION_README.md          (200+ lines)
 ✓ FEATURE_1_CHECKLIST.md                    (300+ lines)
 
 UPDATED:
@@ -146,7 +146,7 @@ svg = dot.pipe(format="svg").decode("utf-8")
 → Read: `IMPLEMENTATION_SUMMARY_FEATURE_1.md` then review tests
 
 ### Full Documentation Map
-→ Read: `FEATURE_1_DOCUMENTATION_INDEX.md`
+→ Read: `FEATURE_1_DOCUMENTATION_README.md`
 
 ---
 
@@ -252,7 +252,7 @@ A: Yes! Edit `_get_node_color()` in `graph_generator.py` to adjust thresholds.
 3. Done!
 
 ### Full Understanding (30 minutes)
-1. Read: `FEATURE_1_DOCUMENTATION_INDEX.md`
+1. Read: `FEATURE_1_DOCUMENTATION_README.md`
 2. Pick documents relevant to your role
 3. Read at your own pace
 
