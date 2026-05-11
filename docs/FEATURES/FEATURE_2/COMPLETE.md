@@ -106,7 +106,7 @@ Backward Compatible:    YES
 2. `graph_generator.py` - +260 lines (helpers + updates)
 3. `tests/test_graph_generator.py` - +280 lines (16 tests)
 4. `tests/test_cribl_api.py` - +40 lines (2 tests)
-5. `docs/CODE_REFERENCE.md` - +35 lines (documentation)
+5. `docs/API/CODE_REFERENCE.md` - +35 lines (documentation)
 
 ---
 
@@ -202,9 +202,9 @@ Feature #2 works seamlessly with Feature #1:
 ## 📚 Documentation
 
 For detailed documentation, see:
-- [Feature #2 Configuration Analysis Guide](../FEATURE_2_CONFIGURATION_ANALYSIS.md)
-- [Implementation Summary](IMPLEMENTATION_SUMMARY_FEATURE_2.md)
-- [Quick Reference](FEATURE_2_QUICK_REFERENCE.md)
+- [Feature #2 Configuration Analysis Guide](CONFIGURATION_ANALYSIS.md)
+- [Implementation Summary](../../IMPLEMENTATION/DELIVERY_SUMMARY.md)
+- [Quick Reference](QUICK_REFERENCE.md)
 
 ---
 

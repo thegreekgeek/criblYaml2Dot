@@ -174,7 +174,7 @@ for input_data in inputs:
 - `docs/FEATURE_2_CONFIGURATION_ANALYSIS.md` - Complete feature guide
 - `FEATURE_2_IMPLEMENTATION_PLAN.md` - Implementation details
 - `FEATURE_1_QUICK_REFERENCE.md` - Feature #1 reference
-- `docs/CODE_REFERENCE.md` - Code documentation
+- `docs/API/CODE_REFERENCE.md` - Code documentation
 
 ---
 
@@ -192,4 +192,4 @@ All three work together with Feature #1 for comprehensive pipeline visibility.
 
 ---
 
-**Need more details?** See the [complete guide](../FEATURE_2_CONFIGURATION_ANALYSIS.md)
+**Need more details?** See the [complete guide](CONFIGURATION_ANALYSIS.md)

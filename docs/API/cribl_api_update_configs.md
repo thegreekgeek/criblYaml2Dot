@@ -1,13 +1,13 @@
 
-Use the Cribl API to programmatically update the configuration of supported objects like Sources and Destinations. Use the `/system/inputs` endpoints for Sources and the `/system/outputs` endpoints for Destinations (see the [API Reference](/api-reference/) for details).
+Use the Cribl API to programmatically update the configuration of supported objects like Sources and Destinations. Use the `/system/inputs` endpoints for Sources and the `/system/outputs` endpoints for Destinations (see the [API Reference](https://docs.cribl.io/api-reference/) for details).
 
 > ##### About the Example Requests {{< id `about-api-examples` >}}
 >
-> Replace the variables in the example requests with the corresponding information for your Cribl deployment. In the cURL command options, replace `${token}` with a valid [API Bearer token](api-auth). You can also set the `$token` environment variable to match the value of a Bearer token.
+> Replace the variables in the example requests with the corresponding information for your Cribl deployment. In the cURL command options, replace `${token}` with a valid [API Bearer token](cribl_api_authentication.md). You can also set the `$token` environment variable to match the value of a Bearer token.
 >
-> For on-prem deployments, to use `https` in the URL for your requests as shown in these examples, you must [configure Transport Layer Security (TLS)](/stream/securing-tls/).
+> For on-prem deployments, to use `https` in the URL for your requests as shown in these examples, you must [configure Transport Layer Security (TLS)](https://docs.cribl.io/stream/securing-tls/).
 >
-> In Cribl.Cloud and other distributed deployments, you must **commit** and **deploy** the changes you make. You can use the Cribl API to [automate commit and deploy commands](commit-deploy).
+> In Cribl.Cloud and other distributed deployments, you must **commit** and **deploy** the changes you make. You can use the Cribl API to [automate commit and deploy commands](https://docs.cribl.io/stream/deploy-commit/).
 >
 {.box .info}
 

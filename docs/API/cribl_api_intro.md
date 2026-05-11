@@ -8,18 +8,18 @@ The Cribl API is a RESTful API that provides a centrally managed control plane f
 
 The Cribl API generally follows a resource-based structure in which each endpoint corresponds with a specific Cribl resource or collection of resources. In request URLs, resource-specific paths branch off from the [base URL](#base-urls).
 
-Read the [Authentication](api-auth) page to learn how to authenticate to the Cribl API.
+Read the [Authentication](cribl_api_authentication.md) page to learn how to authenticate to the Cribl API.
 
 > ##### About PATCH Requests {{< id `about-patch` >}}
 >
-> In the Cribl API for the control plane, PATCH requests require a complete representation of the resource that you want to update. Endpoints that use the PATCH method do not support partial updates. Cribl removes any omitted fields when updating the resource. If you use a GET request to retrieve an existing configuration to use in the body of a PATCH request, confirm that the configuration is correct. If the existing configuration is incorrect, the updated resource may not function as expected. The [Update Configurations](update-configurations) workflow provides an example for updating a Destination using the PATCH method.
+> In the Cribl API for the control plane, PATCH requests require a complete representation of the resource that you want to update. Endpoints that use the PATCH method do not support partial updates. Cribl removes any omitted fields when updating the resource. If you use a GET request to retrieve an existing configuration to use in the body of a PATCH request, confirm that the configuration is correct. If the existing configuration is incorrect, the updated resource may not function as expected. The [Update Configurations](cribl_api_update_configs.md) workflow provides an example for updating a Destination using the PATCH method.
 > 
 > The Cribl API for the management plane does support partial updates for endpoints that use the PATCH method.
 {.box .warning}
 
 ## Try It Out {#try-it-out}
 
-The [API Reference](/api-reference/) is also available in Cribl at **Settings** > **Global** > **API Reference**. We recommend using the in-product API Reference because it features a **Try it out** button for each endpoint that you can use to construct and execute a `curl` command and examine the response. The in-product API Reference aligns with your environment and provides a seamless testing experience.
+The [API Reference](https://docs.cribl.io/api-reference/) is also available in Cribl at **Settings** > **Global** > **API Reference**. We recommend using the in-product API Reference because it features a **Try it out** button for each endpoint that you can use to construct and execute a `curl` command and examine the response. The in-product API Reference aligns with your environment and provides a seamless testing experience.
 
 At the top of the in-product API Reference, a **Servers** drop-down menu lists the base URLs associated with your Stream Leader and Worker Groups, Edge Fleets, and Search instance. **Try it out** commands use the base URL that you select from the **Servers** drop-down menu. The default selection in the **Servers** drop-down is the base URL for your Leader.
 
@@ -29,14 +29,14 @@ The base URL is the root address for making requests to the Cribl API. The stand
 
 Follow the format examples in this section to construct the base URL for your Cribl deployment. The correct base URL depends first on whether the target endpoint is in the [control plane](#control-plane-base-url) or [management plane](#mgmt-plane-base-url). For control plane endpoints, the base URL further depends on whether the target endpoint operates in the [global](#base-url-global), [Group/Fleet or Host](#base-url-group-fleet-host), or [Cribl Search](#base-url-cribl-search) context.
 
-In [hybrid deployments](/stream/cloud-enterprise/#hybrid) with a Cribl.Cloud Leader and on-prem workers, API requests use the Cribl.Cloud base URL format. This is true even in the [Group/Fleet or Host](#base-url-group-fleet-host) context because API requests are served from the Cribl.Cloud Leader.
+In [hybrid deployments](https://docs.cribl.io/stream/cloud-enterprise/#hybrid) with a Cribl.Cloud Leader and on-prem workers, API requests use the Cribl.Cloud base URL format. This is true even in the [Group/Fleet or Host](#base-url-group-fleet-host) context because API requests are served from the Cribl.Cloud Leader.
 
 > On Cribl.Cloud Government, API requests use a different base URL. Log in to Cribl.Cloud Government to get a customized base URL example. 
 > To open a Help drawer that displays the example, navigate to **Products > Cribl > Organization > API Credentials** and select the tooltip icon next to **Add Credential**.
 >
 {.box .cloud}
 
-To compose the complete URL for a request to a specific endpoint, append the endpoint path that is listed in the [API Reference](/api-reference/) to the base URL.
+To compose the complete URL for a request to a specific endpoint, append the endpoint path that is listed in the [API Reference](https://docs.cribl.io/api-reference/) to the base URL.
 
 ### Control Plane Base URLs {#control-plane-base-url}
 
@@ -173,7 +173,7 @@ https://${hostname}:${port}/api/v1/w/abc123a9-ea69-4066-b295-456defb55784/edge/m
 
 #### Cribl Search Context {#base-url-cribl-search}
 
-For [Cribl Search endpoints](/cribl-as-code/api-reference/control-plane/cribl-search), the base URL includes `/m` and `default_search`:
+For [Cribl Search endpoints](https://docs.cribl.io/cribl-as-code/api-reference/control-plane/cribl-search), the base URL includes `/m` and `default_search`:
 
 ```
 https://${workspaceName}-${organizationId}.cribl.cloud/api/v1/m/default_search
@@ -189,7 +189,7 @@ https://${workspaceName}-${organizationId}.cribl.cloud/api/v1/m/default_search/s
 
 The management plane includes endpoints for administrative tasks like configuring and managing Workspaces. The management plane is supported for Cribl.Cloud only.
 
-For [management plane endpoints](/cribl-as-code/api-reference/management-plane/workspaces), the base URL is:
+For [management plane endpoints](https://docs.cribl.io/cribl-as-code/api-reference/management-plane/workspaces), the base URL is:
 
 ```
 https://gateway.cribl.cloud/
@@ -207,13 +207,13 @@ Many Cribl API endpoints require to you provide path parameters. Most path param
 
 For some endpoints, path parameters limit the scope of the request in some way. For example, in the endpoint `GET /products/{product}/groups`, the `{product}` path parameter indicates the Cribl product whose Worker Groups or Edge Fleets should be listed in the response. In another example, `GET /p/{pack}/pipelines`, the `{pack}` path parameter limits the response to Pipelines within the specified Pack.
 
-The [API Reference](/api-reference/) identifies and describes the path parameters for each endpoint.
+The [API Reference](https://docs.cribl.io/api-reference/) identifies and describes the path parameters for each endpoint.
 
 ## Query Parameters
 
 Some Cribl API endpoints support optional query parameters for filtering or modifying the response. For example, endpoints that return a list of objects can have lengthy responses, so they might support `limit` and `offset` query parameters to use for paginating the response. Other endpoints might support query parameters that allow you to specify additional properties to include in the response or a JavaScript expression to apply as a filter.
 
-The [API Reference](/api-reference/) identifies and describes the supported query parameters for each endpoint.
+The [API Reference](https://docs.cribl.io/api-reference/) identifies and describes the supported query parameters for each endpoint.
 
 ## Request Size Limit
 
@@ -238,14 +238,14 @@ curl --request POST \
 
 If the request omits the `Content-Type` header or the value does not match the supported media type for the endpoint, the server might return an error.
 
-For most `POST`, `PUT`, and `PATCH` endpoints in the Cribl API, the media type for the request body is `application/json`. Some endpoints support other media types, such as `application/x-ndjson` or `application/x-www-form-urlencoded`. The [API Reference](/api-reference/) specifies the supported media type for each endpoint in the **Request body** drop-down list.
+For most `POST`, `PUT`, and `PATCH` endpoints in the Cribl API, the media type for the request body is `application/json`. Some endpoints support other media types, such as `application/x-ndjson` or `application/x-www-form-urlencoded`. The [API Reference](https://docs.cribl.io/api-reference/) specifies the supported media type for each endpoint in the **Request body** drop-down list.
 
-![Location of the request body media type for an endpoint in the API Reference.](request-media-type-api-reference.png)
+![Location of the request body media type for an endpoint in the API Reference.](https://docs.cribl.io/images/request-media-type-api-reference.png)
 {border="true" caption="Endpoint's request body media type in API Reference"}
 
-The [API Reference](/api-reference/) also specifies the media type for each endpoint's responses, which is helpful for ensuring proper data processing.
+The [API Reference](https://docs.cribl.io/api-reference/) also specifies the media type for each endpoint's responses, which is helpful for ensuring proper data processing.
 
-![Location of the response media type for an endpoint in the API Reference.](response-media-type-api-reference.png)
+![Location of the response media type for an endpoint in the API Reference.](https://docs.cribl.io/images/response-media-type-api-reference.png)
 {border="true" caption="Endpoint's response media type in API Reference"}
 
 ## HTTP Status Codes
