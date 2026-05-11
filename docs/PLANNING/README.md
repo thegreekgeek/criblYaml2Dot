@@ -7,9 +7,9 @@ Planning and specification documents for feature implementation.
 ## Feature #2 Planning
 
 ### Implementation Plans
-- **[Implementation Plan](../../FEATURE_2_IMPLEMENTATION_PLAN.md)** - Detailed technical specification
-- **[Planning Summary](../../FEATURE_2_PLANNING_SUMMARY.md)** - Planning overview
-- **[Visual Plan](../../FEATURE_2_VISUAL_PLAN.md)** - Diagrams and flowcharts
+- **[Implementation Plan](PROJECT_STRUCTURE.md)** - Detailed technical specification
+- **[Planning Summary](FEATURES.md)** - Planning overview
+- **[Visual Plan](FEATURE_FEASIBILITY.md)** - Diagrams and flowcharts
 
 ### Contents
 - Phase-by-phase breakdown

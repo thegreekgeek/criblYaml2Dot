@@ -14,17 +14,17 @@ Your are responsible for ensuring that your applications obtain a new Bearer tok
 
 
 
-> For on-prem deployments, if you're using SSO/OpenID Connect Authentication, you must toggle on **Allow login as Local User** in Cribl (see [Set Up Fallback Access](/iam/sso-on-prem/#fallback-access-on-prem)). You'll need to be a Local user when you authenticate.
+> For on-prem deployments, if you're using SSO/OpenID Connect Authentication, you must toggle on **Allow login as Local User** in Cribl (see [Set Up Fallback Access](https://docs.cribl.io/iam/sso-on-prem/#fallback-access-on-prem)). You'll need to be a Local user when you authenticate.
 >
-> To use `https` for on-prem requests, you must [configure Transport Layer Security (TLS)](/stream/securing-tls/). If you do not configure TLS, use `http` instead. Use `http` only for testing in development environments. In production, configure TLS and use `https` to secure your communications.
+> To use `https` for on-prem requests, you must [configure Transport Layer Security (TLS)](https://docs.cribl.io/stream/securing-tls/). If you do not configure TLS, use `http` instead. Use `http` only for testing in development environments. In production, configure TLS and use `https` to secure your communications.
 >
 {.box .warning}
 
 ## Authenticate in Cribl.Cloud and Hybrid Deployments {#api-auth-cloud}
 
-To authenticate for API requests to [control plane](/cribl-as-code/api-reference/control-plane/cribl-core) (Cribl.Cloud or hybrid) or [management plane](/cribl-as-code/api-reference/management-plane/workspaces) (Cribl.Cloud) endpoints, first create an API Credential. The API Credential provides a **Client ID** and **Client Secret**. Provide these in a request to `https://login.cribl.cloud/oauth/token` to obtain a 24-hour Bearer token to authenticate subsequent API requests.
+To authenticate for API requests to [control plane](https://docs.cribl.io/cribl-as-code/api-reference/control-plane/cribl-core) (Cribl.Cloud or hybrid) or [management plane](https://docs.cribl.io/cribl-as-code/api-reference/management-plane/workspaces) (Cribl.Cloud) endpoints, first create an API Credential. The API Credential provides a **Client ID** and **Client Secret**. Provide these in a request to `https://login.cribl.cloud/oauth/token` to obtain a 24-hour Bearer token to authenticate subsequent API requests.
 
-The authentication process is the same for [control plane](/cribl-as-code/api-reference/control-plane/cribl-core) and [management plane](/cribl-as-code/api-reference/management-plane/workspaces) requests. The only difference is the [base URL](api#base-urls) and endpoint you use for your API requests.
+The authentication process is the same for [control plane](https://docs.cribl.io/cribl-as-code/api-reference/control-plane/cribl-core) and [management plane](https://docs.cribl.io/cribl-as-code/api-reference/management-plane/workspaces) requests. The only difference is the [base URL](https://docs.cribl.io/api#base-urls) and endpoint you use for your API requests.
 
 > On Cribl.Cloud Government, authentication requests use a different URL and request format. Log in to Cribl.Cloud Government to get a customized example of the authentication request. 
 > To open a Help drawer that displays the example, navigate to **Products > Cribl > Organization > API Credentials** and select the tooltip icon next to **Add Credential**.
@@ -40,11 +40,11 @@ To create an API Credential:
 1. In the sidebar, select **Organization**, and then select **API Credentials**.
 1. Select **Add Credential**.
 1. Enter a **Name** and an optional **Description**.
-1. In the **Organization Permissions** drop-down menu, select a Role to use for defining [Permissions](/iam/permissions#organization) for the Credential's tokens.
+1. In the **Organization Permissions** drop-down menu, select a Role to use for defining [Permissions](https://docs.cribl.io/iam/permissions#organization) for the Credential's tokens.
 
     The **Organization Permissions** selector is available on [certain plan/license tiers](https://cribl.io/pricing/). Without a proper license, all tokens are granted the Admin Role.
 
-    - If you choose the **User** Role, under **Workspace Access**, define the desired [Permissions](/iam/permissions#workspace) for specific [Workspaces](/stream/workspaces).
+    - If you choose the **User** Role, under **Workspace Access**, define the desired [Permissions](https://docs.cribl.io/iam/permissions#workspace) for specific [Workspaces](https://docs.cribl.io/stream/workspaces).
     
     - Choosing the **Admin** or **Owner** Role automatically grants admin access to all Workspaces.
 
@@ -56,7 +56,7 @@ The API Credential includes a **Client ID** and a **Client Secret** that Organiz
 
 The **Client ID** and **Client Secret** are sensitive information and should be kept private.
 
-![API Credentials with Client ID and Client Secret](cloud-api-credential-and-token-4.9.png)
+![API Credentials with Client ID and Client Secret](https://docs.cribl.io/images/cloud-api-credential-and-token-4.9.png)
 {scale="90%" border="true"}
 
 Once you have the **Client ID** and **Client Secret**, provide them in the body of a request to `https://login.cribl.cloud/oauth/token`:
@@ -81,7 +81,7 @@ curl -X POST 'https://login.cribl.cloud/oauth/token' \
 As shown in the following example response, the JSON object in the response includes several attributes:
 
 - `access_token`: The Bearer token to use in the `Authorization` header for authentication in subsequent API requests.
-- `scope`: The [Permissions](/iam/permissions) that the Bearer token grants.
+- `scope`: The [Permissions](https://docs.cribl.io/iam/permissions) that the Bearer token grants.
 - `expires_in`: The number of seconds until the Bearer token expires. In Cribl.Cloud/hybrid, Bearer tokens expire `24` hours (`86400` seconds) after they are created. You are responsible for ensuring that your applications obtain a new Bearer token within the expiration window for each token.
 - `token_type`: The type of the token. in Cribl.Cloud/hybrid, the value is always `Bearer`. 
 
@@ -162,5 +162,5 @@ To use the script, you'll need:
 
 - Python 3.
 - The Python 3 Requests module (use brew or pip3 to install).
-- A working, distributed Cribl Stream or Edge installation, with a configured [Splunk HEC Source](/stream/sources-splunk-hec).
+- A working, distributed Cribl Stream or Edge installation, with a configured [Splunk HEC Source](https://docs.cribl.io/stream/sources-splunk-hec).
 - An admin username and password.

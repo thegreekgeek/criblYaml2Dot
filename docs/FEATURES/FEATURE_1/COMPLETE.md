@@ -73,7 +73,7 @@ AFTER:
    - Future work roadmap
    [290 lines]
 
-✅ docs/CODE_REFERENCE.md [UPDATED]
+✅ docs/API/CODE_REFERENCE.md [UPDATED]
    - New API methods documented
    - Graph generator enhancements explained
    [+45 lines]
@@ -165,9 +165,9 @@ All tests:
 ## 📚 Documentation
 
 For detailed documentation, see:
-- [Feature #1 Metrics Overlay Guide](../FEATURE_1_METRICS_OVERLAY.md)
-- [Implementation Summary](IMPLEMENTATION_SUMMARY_FEATURE_1.md)
-- [Quick Reference](FEATURE_1_QUICK_REFERENCE.md)
+- [Feature #1 Metrics Overlay Guide](METRICS_OVERLAY.md)
+- [Implementation Summary](../../IMPLEMENTATION/DELIVERY_SUMMARY.md)
+- [Quick Reference](QUICK_REFERENCE.md)
 
 ---
 
