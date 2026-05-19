@@ -125,7 +125,7 @@ README.md → DOCUMENTATION.md → docs/FEATURES/ → Feature guides
 
 ### Path 2: Developer
 ```
-DOCUMENTATION.md → docs/CODE_REFERENCE.md → docs/FEATURES/
+DOCUMENTATION.md → docs/API/CODE_REFERENCE.md → docs/FEATURES/
 ```
 
 ### Path 3: Quick Lookup
@@ -166,7 +166,7 @@ Ready to scale
 **→ [README.md](README.md)**
 
 ### Entry Point 2: Documentation Index
-**→ [DOCUMENTATION.md](DOCUMENTATION.md)**
+**→ [DOCUMENTATION.md](../../DOCUMENTATION.md)**
 
 ### Entry Point 3: Documentation Folder
 **→ [docs/README.md](docs/README.md)**
@@ -215,7 +215,7 @@ FEATURE_*_COMPLETE.md / FEATURE_*_DELIVERY_REPORT.md
 ```
 DOCUMENTATION.md
     ↓
-docs/CODE_REFERENCE.md
+docs/API/CODE_REFERENCE.md
     ↓
 docs/FEATURES/*/README.md
 ```
@@ -254,4 +254,4 @@ FEATURE_*_QUICK_REFERENCE.md (direct access)
 
 **Documentation is now organized, navigable, and ready to grow!** 🎉
 
-Start exploring with **[DOCUMENTATION.md](DOCUMENTATION.md)**
+Start exploring with **[DOCUMENTATION.md](../../DOCUMENTATION.md)**
