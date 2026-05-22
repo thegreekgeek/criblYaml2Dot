@@ -69,7 +69,7 @@ python -m unittest tests/test_cribl_api.py
 ## Code Style
 
 *   **Python**: Follow PEP 8 guidelines.
-*   **Documentation**: Ensure all new functions and classes have docstrings. Update `docs/CODE_REFERENCE.md` if you modify the API or architecture.
+*   **Documentation**: Ensure all new functions and classes have docstrings. Update `docs/API/CODE_REFERENCE.md` if you modify the API or architecture.
 *   **Comments**: Write clear and concise comments where necessary.
 
 ## Docker
