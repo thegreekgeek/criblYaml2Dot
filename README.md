@@ -97,18 +97,13 @@ python -m unittest discover tests
 
 ## API Reference
 
-This repository includes local copies of Cribl API documentation for reference:
+For official Cribl API documentation, please refer to [https://docs.cribl.io/](https://docs.cribl.io/).
 
-*   [Cribl API Introduction](./docs/cribl_api_intro.md)
-*   [Authentication](./docs/cribl_api_authentication.md)
-*   [Update Configurations](./docs/cribl_api_update_configs.md)
-*   [OpenAPI Definition](./docs/cribl-apidocs-4.15.1-1b453caa.yml)
+This repository includes local copies of Cribl API documentation for reference, accessible via the [Documentation Index](DOCUMENTATION.md).
 
 ## Documentation
 
-For a high-level overview of the system architecture, please see [Architecture Overview](docs/ARCHITECTURE.md).
-
-For detailed technical documentation of the codebase, including class references and logic, please see [Code Reference](docs/CODE_REFERENCE.md).
+For a complete guide to the project, including architecture, API references, feature documentation, and planning, please see the [Documentation Index](DOCUMENTATION.md).
 
 ## Contributing
 
