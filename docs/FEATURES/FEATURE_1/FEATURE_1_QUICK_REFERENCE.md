@@ -80,7 +80,7 @@ None new - uses existing:
 | `graph_generator.py` | Added 2 helper functions, enhanced main function |
 | `tests/test_graph_generator.py` | 7 new test cases |
 | `tests/test_cribl_api.py` | 4 new test cases |
-| `docs/CODE_REFERENCE.md` | Updated API & graph generator docs |
+| `docs/API/CODE_REFERENCE.md` | Updated API & graph generator docs |
 
 ## Testing
 
@@ -123,4 +123,4 @@ python -m pytest tests/test_cribl_api.py -v
 
 ---
 
-For more details, see the [complete guide](../FEATURE_1_METRICS_OVERLAY.md)
+For more details, see the [complete guide](FEATURE_1_METRICS_OVERLAY.md)
