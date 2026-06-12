@@ -48,7 +48,7 @@ svg = dot.pipe(format="svg").decode("utf-8")
 → [FEATURE_1_QUICK_REFERENCE.md](FEATURE_1_QUICK_REFERENCE.md)
 
 **Complete Understanding (15 min):**
-→ [FEATURE_1_METRICS_OVERLAY.md](../FEATURE_1_METRICS_OVERLAY.md)
+→ [FEATURE_1_METRICS_OVERLAY.md](FEATURE_1_METRICS_OVERLAY.md)
 
 **Technical Details (10 min):**
 → [IMPLEMENTATION_SUMMARY_FEATURE_1.md](IMPLEMENTATION_SUMMARY_FEATURE_1.md)
@@ -103,4 +103,4 @@ Test Coverage:     100%
 
 **Status:** ✅ Production Ready
 
-Next: [Feature #2](../FEATURE_2/)
+Next: [Feature #2](../FEATURE_2/INDEX.md)

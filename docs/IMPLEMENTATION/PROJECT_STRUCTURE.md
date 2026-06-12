@@ -178,8 +178,8 @@ Ready to scale
 ### New Navigation Files
 - [x] DOCUMENTATION.md - Main index
 - [x] docs/README.md - Docs overview
-- [x] docs/FEATURES/FEATURE_1/README.md - Feature #1 index
-- [x] docs/FEATURES/FEATURE_2/README.md - Feature #2 index
+- [x] docs/FEATURES/FEATURE_1/INDEX.md - Feature #1 index
+- [x] docs/FEATURES/FEATURE_2/INDEX.md - Feature #2 index
 
 ### New Structure
 - [x] Organized docs/ folder
