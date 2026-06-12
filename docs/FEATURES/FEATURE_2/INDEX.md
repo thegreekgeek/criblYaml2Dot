@@ -49,7 +49,7 @@ svg = dot.pipe(format="svg").decode("utf-8")
 → [FEATURE_2_QUICK_REFERENCE.md](FEATURE_2_QUICK_REFERENCE.md)
 
 **Complete Understanding (20 min):**
-→ [FEATURE_2_CONFIGURATION_ANALYSIS.md](../FEATURE_2_CONFIGURATION_ANALYSIS.md)
+→ [FEATURE_2_CONFIGURATION_ANALYSIS.md](FEATURE_2_CONFIGURATION_ANALYSIS.md)
 
 **Delivery Information (10 min):**
 → [FEATURE_2_DELIVERY_REPORT.md](FEATURE_2_DELIVERY_REPORT.md)
@@ -116,4 +116,4 @@ For planning and specification documents, see [Planning folder](../../PLANNING/)
 
 **Status:** ✅ Production Ready
 
-Previous: [Feature #1](../FEATURE_1/)
+Previous: [Feature #1](../FEATURE_1/INDEX.md)
