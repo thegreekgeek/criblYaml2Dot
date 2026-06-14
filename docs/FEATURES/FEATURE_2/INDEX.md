@@ -9,7 +9,7 @@
 
 ### Quick References
 - **[Quick Reference](FEATURE_2_QUICK_REFERENCE.md)** (5 min) - Visual guide and FAQs
-- **[Complete Guide](FEATURE_2_CONFIGURATION_ANALYSIS.md)** (20 min) - Full feature documentation
+- **[Complete Guide](../../FEATURE_2_CONFIGURATION_ANALYSIS.md)** (20 min) - Full feature documentation
 
 ### Implementation Details
 - **[Delivery Report](FEATURE_2_DELIVERY_REPORT.md)** (10 min) - Delivery and deployment

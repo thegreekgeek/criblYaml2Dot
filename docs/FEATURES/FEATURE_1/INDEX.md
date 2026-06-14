@@ -9,7 +9,7 @@
 
 ### Quick References
 - **[Quick Reference](FEATURE_1_QUICK_REFERENCE.md)** (5 min) - Visual guide and FAQs
-- **[Complete Guide](FEATURE_1_METRICS_OVERLAY.md)** (15 min) - Full feature documentation
+- **[Complete Guide](../../FEATURE_1_METRICS_OVERLAY.md)** (15 min) - Full feature documentation
 
 ### Implementation Details
 - **[Final Report](FEATURE_1_FINAL_REPORT.md)** (10 min) - Deployment readiness

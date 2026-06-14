@@ -1,6 +1,6 @@
 # Feature Feasibility Analysis
 
-This document provides a feasibility analysis for the features proposed in `FEATURES.md`, based on the current codebase and the Cribl API documentation (v4.15.1).
+This document provides a feasibility analysis for the features proposed in `README.md`, based on the current codebase and the Cribl API documentation (v4.15.1).
 
 ## 1. Observability and Metrics Overlay
 
