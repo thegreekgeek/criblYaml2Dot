@@ -95,20 +95,18 @@ python -m unittest discover tests
 *   **Connection Errors**:
     *   If running in Docker and connecting to a Cribl instance on the host machine, you may need to use `http://host.docker.internal:9000` as the `CRIBL_BASE_URL`.
 
+## Documentation
+
+For a complete guide to the project, please see [DOCUMENTATION.md](DOCUMENTATION.md).
+
 ## API Reference
 
 This repository includes local copies of Cribl API documentation for reference:
 
-*   [Cribl API Introduction](./docs/cribl_api_intro.md)
-*   [Authentication](./docs/cribl_api_authentication.md)
-*   [Update Configurations](./docs/cribl_api_update_configs.md)
-*   [OpenAPI Definition](./docs/cribl-apidocs-4.15.1-1b453caa.yml)
-
-## Documentation
-
-For a high-level overview of the system architecture, please see [Architecture Overview](docs/ARCHITECTURE.md).
-
-For detailed technical documentation of the codebase, including class references and logic, please see [Code Reference](docs/CODE_REFERENCE.md).
+*   [Cribl API Introduction](./docs/API/cribl_api_intro.md)
+*   [Authentication](./docs/API/cribl_api_authentication.md)
+*   [Update Configurations](./docs/API/cribl_api_update_configs.md)
+*   [OpenAPI Definition](./docs/API/cribl-apidocs-4.15.1-1b453caa.yml)
 
 ## Contributing
 
