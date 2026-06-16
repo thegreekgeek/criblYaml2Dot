@@ -14,7 +14,7 @@
 ✓ cribl_api.py           +48 lines  (3 new methods)
 ✓ graph_generator.py     +120 lines (2 helper functions, enhanced main)
 ✓ tests/test_*.py        +160 lines (11 new tests)
-✓ docs/CODE_REFERENCE.md +45 lines  (documentation updates)
+✓ docs/API/CODE_REFERENCE.md +45 lines  (documentation updates)
 ```
 
 ### ✅ New Features
@@ -61,7 +61,7 @@
 
 ### ✅ Documentation (6 new files)
 ```
-✓ docs/FEATURE_1_METRICS_OVERLAY.md         (290 lines)
+✓ docs/FEATURES/FEATURE_1/FEATURE_1_METRICS_OVERLAY.md         (290 lines)
 ✓ IMPLEMENTATION_SUMMARY_FEATURE_1.md       (150+ lines)
 ✓ FEATURE_1_QUICK_REFERENCE.md              (100+ lines)
 ✓ FEATURE_1_COMPLETE.md                     (200+ lines)
@@ -70,7 +70,7 @@
 ✓ FEATURE_1_CHECKLIST.md                    (300+ lines)
 
 UPDATED:
-✓ docs/CODE_REFERENCE.md                    (+45 lines)
+✓ docs/API/CODE_REFERENCE.md                    (+45 lines)
 ```
 
 ---
@@ -140,7 +140,7 @@ svg = dot.pipe(format="svg").decode("utf-8")
 → Read: `FEATURE_1_COMPLETE.md` then `FEATURE_1_FINAL_REPORT.md`
 
 ### For Developers (30 min)
-→ Read: `docs/FEATURE_1_METRICS_OVERLAY.md` and `docs/CODE_REFERENCE.md`
+→ Read: `docs/FEATURES/FEATURE_1/FEATURE_1_METRICS_OVERLAY.md` and `docs/API/CODE_REFERENCE.md`
 
 ### For QA/Testing
 → Read: `IMPLEMENTATION_SUMMARY_FEATURE_1.md` then review tests
