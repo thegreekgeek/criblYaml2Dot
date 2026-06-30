@@ -51,9 +51,8 @@ python -m unittest discover tests
 
 *   **API Client**: The `CriblAPI` class handles authentication. If you modify it, ensure you handle token management and headers correctly.
 *   **Graphviz**: When modifying graph generation, remember that the `graphviz` library produces DOT source code. Ensure compatibility with standard Graphviz rendering.
-*   **Documentation**: Keep `README.md` and this file updated if you add new features or change the architecture.
+*   **Documentation**: Keep `README.md` and this file updated if you add new features or change the architecture. Refer to `DOCUMENTATION.md` for a comprehensive list of project docs.
 *   **Symlinks**: `GEMINI.md` and `QWEN.md` are symbolic links to this file and should be maintained as such.
-# AGENTS DOCUMENT
 
 ## Objective
 The current objective is to maintain and enhance a Python-based Flask application that visualizes Cribl Stream pipelines. The application retrieves configuration data (inputs, outputs, and pipeline connections) from the Cribl API and generates a Graphviz visualization.
@@ -82,13 +81,13 @@ The project has evolved from a local file-based script to a fully dockerized web
 ## Additional Documentation
 
 For internal code documentation and contribution guidelines:
-- [Code Reference](./docs/CODE_REFERENCE.md)
+- [Code Reference](./docs/API/CODE_REFERENCE.md)
 - [Contributing Guidelines](./CONTRIBUTING.md)
 
 For detailed information on the Cribl API usage, refer to the local documentation files:
-- [Cribl API Introduction](./docs/cribl_api_intro.md)
-- [Cribl API Update Configs](./docs/cribl_api_update_configs.md)
-- [Cribl API Authentication](./docs/cribl_api_authentication.md)
+- [Cribl API Introduction](./docs/API/cribl_api_intro.md)
+- [Cribl API Update Configs](./docs/API/cribl_api_update_configs.md)
+- [Cribl API Authentication](./docs/API/cribl_api_authentication.md)
 
 The OpenAPI definition is available at:
-- [cribl-apidocs-4.15.1-1b453caa.yml](./docs/cribl-apidocs-4.15.1-1b453caa.yml)
+- [cribl-apidocs-4.15.1-1b453caa.yml](./docs/API/cribl-apidocs-4.15.1-1b453caa.yml)
